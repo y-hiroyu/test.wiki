@@ -1,7 +1,7 @@
 # Sylpheed
 SylpheedはUnix系OS上で動作するメールソフト(電子メールクライアント、MUA、メーラ)です。
-:Sylpheedのホームページ|
-http://sylpheed.sraoss.jp/
+
+[Sylpheedのホームページ](http://sylpheed.sraoss.jp/)
 
 ## 特長
 - シンプルで美しく、洗練されたユーザインタフェース
